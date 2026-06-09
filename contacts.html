@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Кибер Охота</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">КИБЕР ОХОТА</a>
+    <nav class="menu">
+      <a href="index.html" class="btn">Главная</a>
+      <a href="catalog.html" class="btn">Каталог</a>
+      <a href="gallery.html" class="btn">Галерея</a>
+      <a href="contacts.html" class="btn active">Контакты</a>
+    </nav>
+  </header>
+  <section class="wrap">
+    <h2>Контакты</h2>
+    <p class="lead">Свяжитесь с нами любым удобным способом.</p>
+    <ul class="info">
+      <li>Москва, ул. Тверская, 1</li>
+      <li> +7 (967) 165 71 74</li>
+      <li>cibershop.barboss@gmail.com</li>
+      <li>Ежедневно с 10:00 до 22:00</li>
+    </ul>
+    
+    <h2>Напишите нам</h2>
+    <p class="lead">Оставьте заявку — перезвоним в течение 15 минут.</p>
+    <form>
+      <input type="text" placeholder="Ваше имя" required>
+      <input type="email" placeholder="Ваш Email" required>
+      <textarea rows="4" placeholder="Сообщение"></textarea>
+      <button type="button" onclick="alert('Спасибо! Заявка принята, скоро перезвоним.')">Отправить заявку</button>
+    </form>
+
+    <h2 style="margin-top:40px">Стоимость доставки</h2>
+    <table>
+      <tr><th>Регион</th><th>Срок</th><th>Цена</th></tr>
+      <tr><td>Москва и область</td><td>1 день</td><td>Бесплатно</td></tr>
+      <tr><td>Санкт-Петербург</td><td>1–2 дня</td><td>199 ₽</td></tr>
+      <tr><td>Города-миллионники</td><td>2–3 дня</td><td>299 ₽</td></tr>
+      <tr><td>Остальная Россия</td><td>3–5 дней</td><td>399 ₽</td></tr>
+    </table>
+    <div class="frame" style="padding-top:42%">
+      <iframe src="https://maps.google.com/maps?q=Moscow,+Tverskaya&z=13&output=embed" title="Карта магазина"></iframe>
+    </div>
+  </section>
+
+  <footer>© 2026<span>Кибер Охота</span> — снаряжение для настоящих хищников </footer>
+</body>
+</html>
